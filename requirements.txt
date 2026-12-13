@@ -1,0 +1,17 @@
+# Core
+streamlit>=1.35
+sentence-transformers>=2.7
+faiss-cpu>=1.8        # on a CUDA machine you may use faiss-gpu via conda instead
+numpy>=1.26
+requests>=2.31
+
+# Wikipedia ZIM reading + HTML parsing (used by build_database_v4.py / image_fetcher.py)
+libzim>=3.4
+beautifulsoup4>=4.12
+
+# Keyword index for article-title autocomplete (build_bm25.py)
+bm25s>=0.2
+psutil>=5.9           # optional: RAM display while building
+
+# PyTorch is pulled in by sentence-transformers. For GPU (CUDA) install the CUDA
+# build first from https://pytorch.org/get-started/locally/

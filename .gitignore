@@ -1,0 +1,21 @@
+# Large data and generated files (build them locally with the scripts)
+*.bin
+*.pkl
+*.zim
+checkpoint.json
+bm25s_index/
+image_cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets / editor
+.env
+.vscode/
+check_*.py
+debug_*.py
+explore_zim.py
+New Text Document.txt
